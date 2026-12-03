@@ -23,6 +23,23 @@ projetos dela, abre um, sabe como está e qual é a próxima ação, e registra 
 atualização.* Funcional, simples e bem estruturado; nada de abstração para
 problema que ainda não existe.
 
+### Princípios (valem para qualquer reconstrução)
+
+1. **O Hub registra o que se usa e onde acessar, nunca como entrar.** Não
+   existe campo de senha ou credencial em lugar nenhum.
+2. **Status, progresso e andamento são informados pelo gestor.** Nada de
+   projeto é calculado automaticamente no MVP.
+3. **O histórico não é cadastrado à mão:** é derivado de eventos gravados
+   junto com cada mudança.
+4. **Responsável é um ator** (pessoa, agente de IA ou automação). Login é só
+   uma credencial ligada a um ator do tipo pessoa.
+5. **Uma organização raiz, várias empresas dentro dela:** a gestão precisa
+   ver as empresas do grupo juntas.
+6. **A IA nunca trava a tela:** mostra a última análise salva, gera em
+   segundo plano, e o fornecedor do modelo é trocável por configuração.
+7. **Autorização de verdade é do servidor e do banco;** o front só reflete.
+8. **Repositório público:** nenhum dado real, nenhum segredo no código.
+
 ## 2. Conceitos do domínio
 
 | Conceito | O que é |
