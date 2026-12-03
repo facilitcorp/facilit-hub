@@ -9,6 +9,7 @@
     "start": "node dist/main.js",
     "migrar": "tsx src/migrar.ts",
     "criar-admin": "tsx src/criar-admin.ts",
+    "redefinir-senha": "tsx src/redefinir-senha.ts",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
     "test": "vitest run"
